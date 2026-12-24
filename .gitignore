@@ -1,0 +1,9 @@
+# Runtime data & cached wallpapers
+data/
+wallpapers/
+custom-wallpapers/
+
+# Build output (distributed via GitHub Releases)
+WallpaperTray.exe
+*.pdb
+*.log
