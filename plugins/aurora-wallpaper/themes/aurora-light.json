@@ -1,0 +1,48 @@
+{
+    "id":  "aurora-light",
+    "label":  "Wallpaper Engine · 动态壁纸",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#f3f7f7",
+                  "foreground":  "#121b20",
+                  "primary":  "#1c9288",
+                  "primaryForeground":  "#ffffff",
+                  "codeForeground":  "#1e7180",
+                  "sidebar":  "#eaf1f0",
+                  "card":  "#fafcfce8",
+                  "homeGlow":  "#1c928824",
+                  "border":  "#1c928826",
+                  "cardBorder":  "#1c928833",
+                  "link":  "#1e7180",
+                  "success":  "#12805c",
+                  "warning":  "#9c6500",
+                  "error":  "#c62839",
+                  "sidebarStrong":  "#dde9e8",
+                  "cardStrong":  "#fafcfcf7",
+                  "borderStrong":  "#1c928845",
+                  "cardBorderStrong":  "#1c928854"
+              },
+    "syntax":  {
+                   "comment":  "#5c707a",
+                   "punctuation":  "#4a5d66",
+                   "property":  "#0369a1",
+                   "deleted":  "#c62839",
+                   "inserted":  "#12805c",
+                   "tag":  "#0f766e",
+                   "constant":  "#9c6500",
+                   "number":  "#9c6500",
+                   "string":  "#047857",
+                   "attrName":  "#0e7490",
+                   "builtin":  "#0284c7",
+                   "operator":  "#3e5560",
+                   "variable":  "#1a2a33",
+                   "attrValue":  "#047857",
+                   "keyword":  "#1c9288",
+                   "function":  "#1d4ed8",
+                   "className":  "#92400e",
+                   "regex":  "#be123c"
+               },
+    "wallpapers":  {
+
+                   }
+}

@@ -39,4 +39,4 @@ and LRU-cached (keeping the 10 most recently used online wallpapers).
 - When the user asks to switch to a specific source (e.g. "换一张 Bing 壁纸", "来张 Chromecast 4K 风景"), pass `source` to `switch_wallpaper`.
 - When the user asks to enable/disable certain sources (e.g. "只轮播 Bing 和 Wallpaper Engine"), pass `enabledSources` to `configure_rotation`.
 - When the user likes the current online wallpaper and wants to keep it (e.g. "收藏当前壁纸"), call `save_favorite_wallpaper`.
-- Changes rewrite `themes/aurora-dark.json` automatically; remind the user once if needed that the preset `Wallpaper Engine · 动态壁纸` must be applied under **Settings > Appearance > Preset** (or `[Aurora 多源动态壁纸](customization://aurora-wallpaper)`) to see live changes.
+- Changes rewrite both `themes/aurora-dark.json` (dark mode) and `themes/aurora-light.json` (light mode) automatically; remind the user once if needed that they **must select the preset `Wallpaper Engine · 动态壁纸` under Settings > Appearance > Preset** (or click **Apply** on the matching Dark/Light theme card under `[Aurora 多源动态壁纸](customization://aurora-wallpaper)`) for wallpaper changes to take effect.

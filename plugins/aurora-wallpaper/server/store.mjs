@@ -56,7 +56,7 @@ export function defaultState(items = []) {
     items[0];
   return {
     currentId: preferred?.id || "",
-    surface: "chat",
+    surface: "both",
     opacity: 0.42,
     autoPalette: true,
     enabledSources: [...ALL_SOURCES],
