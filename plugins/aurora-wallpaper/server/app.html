@@ -13,7 +13,35 @@
       --fg2: var(--color-text-secondary, #93acb4);
       --border: var(--color-border-primary, rgba(255, 255, 255, 0.1));
       --accent: #2ee6a6;
+      --accent-ui: var(--accent);
+      --pill-active-bg: rgba(46, 230, 166, 0.22);
+      --pill-active-border: var(--accent);
+      --pill-active-fg: #d6fff0;
+      --src-on-bg: rgba(46, 230, 166, 0.16);
+      --src-on-border: rgba(46, 230, 166, 0.55);
+      --src-on-fg: #d6fff0;
+      --countdown-active-bg: rgba(46, 230, 166, 0.12);
+      --countdown-active-border: rgba(46, 230, 166, 0.45);
+      --countdown-active-fg: #7ef7cc;
+      --hover-bg: rgba(46, 230, 166, 0.12);
+      --hover-border: rgba(46, 230, 166, 0.55);
+      --switch-on-bg: rgba(46, 230, 166, 0.35);
       --font: var(--font-sans, system-ui, -apple-system, 'Segoe UI', sans-serif);
+    }
+    :root[data-theme="light"] {
+      --accent-ui: #0d9488;
+      --pill-active-bg: rgba(13, 148, 136, 0.16);
+      --pill-active-border: #0d9488;
+      --pill-active-fg: #064e46;
+      --src-on-bg: rgba(13, 148, 136, 0.13);
+      --src-on-border: rgba(13, 148, 136, 0.55);
+      --src-on-fg: #064e46;
+      --countdown-active-bg: rgba(13, 148, 136, 0.12);
+      --countdown-active-border: rgba(13, 148, 136, 0.48);
+      --countdown-active-fg: #065f52;
+      --hover-bg: rgba(13, 148, 136, 0.1);
+      --hover-border: rgba(13, 148, 136, 0.55);
+      --switch-on-bg: rgba(13, 148, 136, 0.28);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -92,16 +120,47 @@
       cursor: pointer;
       transition: background 0.15s, border-color 0.15s, transform 0.1s;
     }
-    button:hover:not(:disabled) { border-color: rgba(46, 230, 166, 0.55); background: rgba(46, 230, 166, 0.12); }
+    button:hover:not(:disabled) { border-color: var(--hover-border); background: var(--hover-bg); }
     button:active:not(:disabled) { transform: scale(0.97); }
-    button:disabled { opacity: 0.5; cursor: not-allowed; }
-    button.primary { background: rgba(46, 230, 166, 0.2); border-color: rgba(46, 230, 166, 0.55); color: #bfffe7; font-weight: 500; }
-    button.fav-active { background: rgba(242, 201, 107, 0.2); border-color: rgba(242, 201, 107, 0.65); color: #fde68a; }
+    button:disabled { opacity: 0.55; cursor: not-allowed; }
+    button.primary { background: var(--pill-active-bg); border-color: var(--pill-active-border); color: var(--pill-active-fg); font-weight: 500; }
+    button.fav-active { background: rgba(242, 201, 107, 0.24); border-color: rgba(217, 155, 24, 0.7); color: #fde68a; }
     button.pill { padding: 4px 9px; font-size: 12px; border-radius: 999px; }
-    button.pill.active { background: rgba(46, 230, 166, 0.22); border-color: var(--accent); color: #d6fff0; font-weight: 600; }
+    button.pill.active { background: var(--pill-active-bg); border-color: var(--pill-active-border); color: var(--pill-active-fg); font-weight: 600; }
     button.src-toggle { padding: 3px 9px; font-size: 11.5px; border-radius: 999px; display: inline-flex; align-items: center; gap: 5px; }
-    button.src-toggle.on { background: rgba(46, 230, 166, 0.16); border-color: rgba(46, 230, 166, 0.55); color: #d6fff0; }
-    button.src-toggle .cnt { font-size: 10.5px; opacity: 0.78; font-variant-numeric: tabular-nums; }
+    button.src-toggle.on { background: var(--src-on-bg); border-color: var(--src-on-border); color: var(--src-on-fg); font-weight: 500; }
+    button.src-toggle .cnt { font-size: 10.5px; opacity: 0.82; font-variant-numeric: tabular-nums; }
+
+    /* Hero buttons always sit on top of the dark gradient veil */
+    .hero-actions button {
+      background: rgba(12, 22, 28, 0.74);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: #eef7f8;
+    }
+    .hero-actions button:hover:not(:disabled) {
+      background: rgba(46, 230, 166, 0.22);
+      border-color: rgba(94, 242, 194, 0.72);
+      color: #ffffff;
+    }
+    .hero-actions button:disabled {
+      opacity: 0.65;
+      color: rgba(238, 247, 248, 0.72);
+    }
+    .hero-actions button.primary {
+      background: rgba(22, 184, 146, 0.88);
+      border-color: rgba(126, 247, 204, 0.8);
+      color: #041a16;
+      font-weight: 600;
+    }
+    .hero-actions button.primary:hover:not(:disabled) {
+      background: rgba(34, 211, 168, 0.95);
+      color: #041a16;
+    }
+    .hero-actions button.fav-active {
+      background: rgba(242, 201, 107, 0.28);
+      border-color: rgba(242, 201, 107, 0.8);
+      color: #fef08a;
+    }
 
     /* Control panel */
     .panel {
@@ -127,14 +186,14 @@
       border: 1px solid var(--border);
       font-variant-numeric: tabular-nums;
     }
-    .countdown.active { color: #7ef7cc; border-color: rgba(46, 230, 166, 0.45); background: rgba(46, 230, 166, 0.12); }
+    .countdown.active { color: var(--countdown-active-fg); border-color: var(--countdown-active-border); background: var(--countdown-active-bg); }
 
     /* Switch */
     .switch { position: relative; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
     .switch input { appearance: none; width: 34px; height: 19px; border-radius: 999px; background: var(--bg3); border: 1px solid var(--border); position: relative; cursor: pointer; transition: background 0.2s; }
     .switch input::after { content: ''; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: var(--fg2); transition: transform 0.2s, background 0.2s; }
-    .switch input:checked { background: rgba(46, 230, 166, 0.35); border-color: var(--accent); }
-    .switch input:checked::after { transform: translateX(15px); background: var(--accent); }
+    .switch input:checked { background: var(--switch-on-bg); border-color: var(--accent-ui); }
+    .switch input:checked::after { transform: translateX(15px); background: var(--accent-ui); }
 
     input[type="number"], input[type="search"] {
       background: var(--bg3);
@@ -148,8 +207,8 @@
     }
     input[type="number"] { width: 64px; text-align: center; }
     input[type="search"] { flex: 1; min-width: 150px; }
-    input[type="search"]:focus, input[type="number"]:focus { border-color: var(--accent); }
-    input[type="range"] { width: 104px; accent-color: var(--accent); cursor: pointer; }
+    input[type="search"]:focus, input[type="number"]:focus { border-color: var(--accent-ui); }
+    input[type="range"] { width: 104px; accent-color: var(--accent-ui); cursor: pointer; }
 
     /* Toolbar */
     .toolbar { display: flex; flex-direction: column; gap: 7px; }
@@ -169,8 +228,8 @@
       cursor: pointer;
       transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
     }
-    .wp-card:hover { transform: translateY(-2px); border-color: rgba(46, 230, 166, 0.55); }
-    .wp-card.current { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .wp-card:hover { transform: translateY(-2px); border-color: var(--hover-border); }
+    .wp-card.current { border-color: var(--accent-ui); box-shadow: 0 0 0 1px var(--accent-ui); }
     .wp-thumb-wrap {
       position: relative;
       aspect-ratio: 16 / 9;
