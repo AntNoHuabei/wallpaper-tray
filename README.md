@@ -89,6 +89,12 @@ WallpaperTray/
 
 ---
 
+## Antigravity 配套插件 / Antigravity Plugin
+
+仓库 `plugins/aurora-wallpaper/` 目录提供同源的 **Antigravity 多源动态壁纸插件（v3.0.0）**，将本项目的 4K 在线壁纸源（Google Chromecast 4K、Bing 4K UHD、Wikimedia 精选摄影）与本地 Wallpaper Engine 静态壁纸、本地收藏夹融合进 Antigravity 界面主题与可视化切换面板。详见 [plugins/aurora-wallpaper/README.md](plugins/aurora-wallpaper/README.md)。
+
+---
+
 ## 许可证 / License
 
 [MIT License](LICENSE)

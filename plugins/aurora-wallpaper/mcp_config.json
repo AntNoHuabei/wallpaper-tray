@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "wallpaper": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs",
+        "--plugin-root=${PLUGIN_ROOT}",
+        "--data-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

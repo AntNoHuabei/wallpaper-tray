@@ -7,3 +7,10 @@ custom-wallpapers/
 WallpaperTray.exe
 *.pdb
 *.log
+
+# Antigravity plugin runtime caches & local wallpaper libraries
+plugins/aurora-wallpaper/assets/wp_*.jpg
+plugins/aurora-wallpaper/assets/catalog.json
+plugins/aurora-wallpaper/assets/online/
+plugins/aurora-wallpaper/assets/custom/
+plugins/aurora-wallpaper/thumbs/

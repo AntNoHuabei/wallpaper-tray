@@ -1,0 +1,12 @@
+{
+  "name": "aurora-wallpaper",
+  "displayName": "Aurora 多源动态壁纸",
+  "description": "融合本地 Wallpaper Engine、Google Chromecast 4K、Bing 4K UHD、Wikimedia 精选摄影与本地收藏夹的 Antigravity 壁纸管理器，支持按需下载、自适应配色、一键收藏与定时自动轮播。",
+  "logo": "assets/logo.svg",
+  "version": "3.0.0",
+  "suggestedPrompts": [
+    "打开壁纸切换面板",
+    "从 Bing 4K 随机切换一张壁纸",
+    "开启每 15 分钟多源自动轮播壁纸"
+  ]
+}
